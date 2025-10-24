@@ -30,6 +30,8 @@ body {
   letter-spacing: 1px;
   box-shadow: 0 3px rgba(249, 202, 36, 0.5);
   z-index: 100;
+font-style: italic;
+font-size: 40px;
 }
 
 .magic:focus {
